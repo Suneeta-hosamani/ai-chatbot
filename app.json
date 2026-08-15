@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "AI Chat Assistant",
+    "slug": "ai-chatbot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "aichatbot",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"]
+  }
+}
